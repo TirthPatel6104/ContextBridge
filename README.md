@@ -8,7 +8,7 @@
   <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue?logo=python&logoColor=white" />
   <img alt="Coverage" src="https://img.shields.io/badge/coverage-92%25-brightgreen" />
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green" />
-  <img alt="Version" src="https://img.shields.io/badge/version-0.4.0-purple" />
+  <a href="https://github.com/TirthPatel6104/ContextBridge/releases/tag/v0.4.0"><img alt="Version" src="https://img.shields.io/badge/version-0.4.0-purple" /></a>
 </p>
 
 ---
@@ -172,7 +172,7 @@ cb migrate --to postgres                             # copy local SQLite memory 
 CB_API_KEY=$(openssl rand -hex 24) cb serve --host 0.0.0.0 --port 8000
 ```
 
-[infra/aws/](infra/aws/) provisions ECR, RDS with pgvector, App Runner and an OIDC deploy role with Terraform; [deploy.yml](.github/workflows/deploy.yml) ships every `main` commit and smoke-tests the live URL. Details and an operations checklist are in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+[infra/aws/](infra/aws/) provisions ECR, RDS with pgvector, App Runner and an OIDC deploy role with Terraform. Once the repository variables listed in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) are set, [deploy.yml](.github/workflows/deploy.yml) ships every `main` commit and version tag and smoke-tests the live URL; until then the deploy job is skipped, and there is no public instance. Details and an operations checklist are in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Privacy
 
