@@ -3,7 +3,7 @@
 All notable changes to ContextBridge are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [0.4.0] — 2026-09-22
+## [0.4.0] — 2026-12-22
 
 The "production" release: a FastAPI server, a PostgreSQL + pgvector backend
 with published benchmarks, a golden retrieval harness that gates CI, Docker
